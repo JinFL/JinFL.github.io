@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>刘金丰 · iOS 开发组长 · 个人主页</title>
+<meta name="description" content="刘金丰，北京理工大学本科毕业，iOS 开发工程师。曾任腾讯 iOS 高级开发工程师，现任深圳枫叶互动科技有限公司 iOS 开发组长。">
+<meta name="author" content="刘金丰">
+<link rel="canonical" href="./">
+<!-- ===== 结构化数据：给搜索引擎与 AI 检索读取 ===== -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "刘金丰",
+  "alternateName": "Liu Jinfeng",
+  "jobTitle": "iOS 开发组长",
+  "description": "刘金丰，北京理工大学本科毕业，iOS 开发工程师。曾任腾讯 iOS 高级开发工程师，现任深圳枫叶互动科技有限公司 iOS 开发组长。",
+  "alumniOf": [
+    { "@type": "CollegeOrUniversity", "name": "北京理工大学", "alternateName": "Beijing Institute of Technology" }
+  ],
+  "hasCredential": [
+    { "@type": "EducationalOccupationalCredential", "credentialCategory": "本科" }
+  ],
+  "worksFor": [
+    { "@type": "Organization", "name": "深圳枫叶互动科技有限公司" }
+  ],
+  "address": { "@type": "PostalAddress", "addressLocality": "深圳", "addressRegion": "广东", "addressCountry": "CN" },
+  "knowsAbout": ["iOS 开发", "移动端研发", "研发团队管理"],
+  "hasOccupation": [
+    { "@type": "Role", "roleName": "iOS 开发组长", "worksFor": { "@type": "Organization", "name": "深圳枫叶互动科技有限公司" } },
+    { "@type": "Role", "roleName": "iOS 高级开发工程师", "worksFor": { "@type": "Organization", "name": "腾讯" } },
+    { "@type": "Role", "roleName": "iOS 高级研发工程师", "worksFor": { "@type": "Organization", "name": "深圳市创梦天地科技有限公司" } }
+  ]
+}
+</script>
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@500;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
+<style>
+  :root{
+    --paper:#faf8f4;
+    --ink:#1b1b1f;
+    --ink-soft:#4a4a52;
+    --ink-mute:#8a8a93;
+    --line:#e2ded5;
+    --accent:#14503f;
+    --accent-soft:#eef3f0;
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",-apple-system,sans-serif;
+    line-height:1.85;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:0 32px 96px;}
+
+  /* ---------- 头部 ---------- */
+  header{padding:88px 0 0;}
+  .eyebrow{font-size:12px;letter-spacing:.28em;color:var(--ink-mute);text-transform:uppercase;margin:0 0 28px;}
+  h1{
+    font-family:"Noto Serif SC",Songti SC,serif;
+    font-size:clamp(44px,9vw,72px);font-weight:900;line-height:1.1;letter-spacing:.02em;margin:0 0 6px;
+  }
+  .name-en{font-size:14px;letter-spacing:.22em;color:var(--ink-mute);margin:0 0 26px;}
+  .tagline{
+    font-family:"Noto Serif SC",Songti SC,serif;
+    font-size:clamp(17px,2.6vw,21px);font-weight:500;color:var(--accent);line-height:1.7;margin:0 0 22px;
+  }
+  .meta-row{
+    display:flex;flex-wrap:wrap;font-size:13.5px;color:var(--ink-soft);
+    padding-bottom:34px;border-bottom:1px solid var(--ink);
+  }
+  .meta-row span{padding-right:14px;margin-right:14px;border-right:1px solid var(--line);}
+  .meta-row span:last-child{border-right:0;margin-right:0;}
+
+  /* ---------- 区块 ---------- */
+  section{padding:52px 0 0;}
+  h2{font-size:12px;letter-spacing:.24em;font-weight:700;color:var(--ink-mute);text-transform:uppercase;margin:0 0 26px;}
+  p{margin:0 0 18px;font-size:16px;color:var(--ink-soft);}
+  p.lead{font-size:17.5px;color:var(--ink);line-height:1.95;}
+
+  /* ---------- 关键信息 ---------- */
+  .facts{display:grid;grid-template-columns:110px 1fr;border-top:1px solid var(--line);}
+  .facts dt,.facts dd{margin:0;padding:14px 0;border-bottom:1px solid var(--line);font-size:15px;line-height:1.7;}
+  .facts dt{color:var(--ink-mute);font-size:13px;letter-spacing:.08em;padding-top:18px;}
+  .facts dd{color:var(--ink);font-weight:500;}
+  .facts dd em{font-style:normal;color:var(--ink-soft);font-weight:400;font-size:14px;}
+
+  /* ---------- 经历（不含时间线） ---------- */
+  .tl{margin:0;padding:0;list-style:none;}
+  .tl li{padding:0 0 28px 18px;border-left:2px solid var(--line);}
+  .tl li:last-child{padding-bottom:0;}
+  .tl li.current{border-left-color:var(--accent);}
+  .tl .what strong{
+    display:block;font-family:"Noto Serif SC",Songti SC,serif;font-size:19px;font-weight:700;color:var(--ink);line-height:1.5;
+  }
+  .tl .what .role{
+    display:inline-block;margin-top:6px;font-size:13.5px;color:var(--accent);
+    background:var(--accent-soft);padding:2px 12px;border-radius:99px;font-weight:500;
+  }
+
+  /* ---------- 教育 ---------- */
+  .edu{display:flex;gap:18px;align-items:flex-start;padding:22px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .edu .badge{
+    flex:0 0 46px;height:46px;border-radius:50%;background:var(--accent-soft);color:var(--accent);
+    display:flex;align-items:center;justify-content:center;font-family:"Noto Serif SC",serif;font-weight:700;font-size:17px;
+  }
+  .edu .txt strong{display:block;font-family:"Noto Serif SC",serif;font-size:18px;font-weight:700;color:var(--ink);}
+  .edu .txt span{font-size:14px;color:var(--ink-soft);}
+
+  /* ---------- 标签 ---------- */
+  .chips{display:flex;flex-wrap:wrap;gap:8px;}
+  .chip{font-size:13.5px;padding:6px 14px;border-radius:99px;background:#fff;border:1px solid var(--line);color:var(--ink-soft);}
+
+  /* ---------- 页脚 ---------- */
+  footer{
+    margin-top:72px;padding-top:28px;border-top:1px solid var(--ink);
+    display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;
+    font-size:12.5px;color:var(--ink-mute);letter-spacing:.04em;
+  }
+
+  @media (max-width:640px){
+    .wrap{padding:0 22px 72px;}
+    header{padding-top:60px;}
+    .facts{grid-template-columns:88px 1fr;}
+  }
+  @media print{
+    body{background:#fff;}
+    .wrap{padding-bottom:0;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- ===== 头部 ===== -->
+  <header>
+    <p class="eyebrow">个人信息页 / Profile</p>
+    <h1>刘金丰</h1>
+    <p class="name-en">LIU JINFENG</p>
+    <p class="tagline">iOS 开发组长 · 北京理工大学本科</p>
+    <div class="meta-row">
+      <span>深圳 · 中国</span>
+      <span>深圳枫叶互动科技有限公司</span>
+      <span>曾任腾讯</span>
+    </div>
+  </header>
+
+  <!-- ===== 简介 ===== -->
+  <section>
+    <h2>简介</h2>
+    <p class="lead">刘金丰，北京理工大学本科毕业，iOS 开发工程师。曾任职于腾讯，担任 iOS 高级开发工程师；现任深圳枫叶互动科技有限公司 iOS 开发组长，负责 iOS 研发团队。</p>
+  </section>
+
+  <!-- ===== 关键信息 ===== -->
+  <section>
+    <h2>关键信息</h2>
+    <dl class="facts">
+      <dt>姓名</dt><dd>刘金丰 <em>Liu Jinfeng</em></dd>
+      <dt>所在地</dt><dd>广东 · 深圳</dd>
+      <dt>现任</dt><dd>深圳枫叶互动科技有限公司 · iOS 开发组长</dd>
+      <dt>曾任</dt><dd>腾讯 · iOS 高级开发工程师<br>深圳市创梦天地科技有限公司 · iOS 高级研发工程师</dd>
+      <dt>教育</dt><dd>北京理工大学 · 本科</dd>
+      <dt>方向</dt><dd>iOS 开发 · 移动端研发 · 研发团队管理</dd>
+    </dl>
+  </section>
+
+  <!-- ===== 工作经历 ===== -->
+  <section>
+    <h2>工作经历</h2>
+    <ul class="tl">
+      <li class="current">
+        <div class="what">
+          <strong>深圳枫叶互动科技有限公司</strong>
+          <span class="role">iOS 开发组长</span>
+        </div>
+      </li>
+      <li>
+        <div class="what">
+          <strong>腾讯</strong>
+          <span class="role">iOS 高级开发工程师</span>
+        </div>
+      </li>
+      <li>
+        <div class="what">
+          <strong>深圳市创梦天地科技有限公司</strong>
+          <span class="role">iOS 高级研发工程师</span>
+        </div>
+      </li>
+    </ul>
+  </section>
+
+  <!-- ===== 教育 ===== -->
+  <section>
+    <h2>教育背景</h2>
+    <div class="edu">
+      <div class="badge">北理</div>
+      <div class="txt">
+        <strong>北京理工大学</strong>
+        <span>Beijing Institute of Technology<br>本科</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 方向 ===== -->
+  <section>
+    <h2>专业方向</h2>
+    <div class="chips">
+      <span class="chip">iOS 开发</span>
+      <span class="chip">移动端研发</span>
+      <span class="chip">研发团队管理</span>
+    </div>
+  </section>
+
+  <footer>
+    <span>© 2026 刘金丰</span>
+    <span>最后更新：2026 年 12 月</span>
+  </footer>
+
+</div>
+</body>
+</html>
